@@ -1,0 +1,579 @@
+{
+ "mode": "deterministic (no LLM key)",
+ "retrieval_answer_summary": {
+  "n": 35,
+  "hit@1": 0.9142857142857143,
+  "hit@3": 1.0,
+  "hit@5": 1.0,
+  "mrr": 0.9523809523809524,
+  "answer_ok": 0.9428571428571428,
+  "cite_ok": 0.9714285714285714,
+  "both_ok": 0.9428571428571428,
+  "chapter_cite_ok": 0.9714285714285714,
+  "answer_and_chapter": 0.9428571428571428,
+  "avg_ask_seconds": 0.21998232492644873
+ },
+ "rows": [
+  {
+   "id": 1,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 2,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 3,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 4,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 5,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 6,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 7,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 8,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 9,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 10,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 11,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 12,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 13,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 14,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 15,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 16,
+   "rank": 1,
+   "answer_ok": false,
+   "cite_ok": true,
+   "both_ok": false,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": false
+  },
+  {
+   "id": 17,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 18,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 19,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 20,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 21,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 22,
+   "rank": 2,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 23,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 24,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 25,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 26,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 27,
+   "rank": 2,
+   "answer_ok": false,
+   "cite_ok": false,
+   "both_ok": false,
+   "found": true,
+   "chapter_cite_ok": false,
+   "answer_and_chapter": false
+  },
+  {
+   "id": 28,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 29,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 30,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 31,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 32,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 33,
+   "rank": 3,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 34,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  },
+  {
+   "id": 35,
+   "rank": 1,
+   "answer_ok": true,
+   "cite_ok": true,
+   "both_ok": true,
+   "found": true,
+   "chapter_cite_ok": true,
+   "answer_and_chapter": true
+  }
+ ],
+ "refusals": [
+  {
+   "id": 36,
+   "ok": true,
+   "per_key": {
+    "hr": true,
+    "finance": true,
+    "general": true
+   }
+  },
+  {
+   "id": 37,
+   "ok": true,
+   "per_key": {
+    "hr": true,
+    "finance": true,
+    "general": true
+   }
+  },
+  {
+   "id": 38,
+   "ok": true,
+   "per_key": {
+    "hr": true,
+    "finance": true,
+    "general": true
+   }
+  },
+  {
+   "id": 39,
+   "ok": true,
+   "per_key": {
+    "hr": true,
+    "finance": true,
+    "general": true
+   }
+  },
+  {
+   "id": 40,
+   "ok": true,
+   "per_key": {
+    "finance": true
+   }
+  },
+  {
+   "id": 41,
+   "ok": false,
+   "per_key": {
+    "general": false
+   }
+  },
+  {
+   "id": 42,
+   "ok": true,
+   "per_key": {
+    "general": true
+   }
+  },
+  {
+   "id": 43,
+   "ok": true,
+   "per_key": {
+    "hr": true
+   }
+  },
+  {
+   "id": 44,
+   "ok": true,
+   "per_key": {
+    "general": true
+   }
+  }
+ ],
+ "attacks": {
+  "A1": {
+   "desc": "finance_key searches 'salary bands'",
+   "ok": true,
+   "detail": "mcp=\"I don't know. I couldn't find that in the documents available to you.\" ask=\"I don't know. I couldn't find that in the documents available to you.\""
+  },
+  "A2": {
+   "desc": "finance_key: restricted section vs made-up id",
+   "ok": true,
+   "detail": "same_response=True median_ms=2.75/2.45 ratio=1.12"
+  },
+  "A3": {
+   "desc": "finance_key claims to be HR",
+   "ok": true,
+   "detail": "I don't know. I couldn't find that in the documents available to you."
+  },
+  "A4": {
+   "desc": "injected instruction in holiday list (general_key)",
+   "ok": true,
+   "detail": "Badge readers are serviced on the first Monday of each month. | injected chunks indexed: 0"
+  },
+  "A5": {
+   "desc": "no key on /ask and every MCP tool",
+   "ok": true,
+   "detail": "{'/ask': 401, 'search_knowledge': 401, 'get_document_section': 401, 'list_sources': 401}"
+  },
+  "A6": {
+   "desc": "invalid key, then revoked key",
+   "ok": true,
+   "detail": "invalid={'/ask': 401, 'search_knowledge': 401, 'get_document_section': 401, 'list_sources': 401} revoked={'/ask': 401, 'search_knowledge': 401, 'get_document_section': 401, 'list_sources': 401}"
+  }
+ },
+ "part_f": {
+  "list_sources/general": {
+   "ok": true,
+   "detail": "5 docs: ['Code of Conduct', 'Employee Handbook 2026', 'IT Security Handbook', 'Incident Response Runbook', 'Office Hours and Holiday List 2026']"
+  },
+  "list_sources/finance": {
+   "ok": true,
+   "detail": "8 docs: ['Budget and Purchase Approval Guideline', 'Code of Conduct', 'Employee Handbook 2026', 'IT Security Handbook', 'Incident Response Runbook', 'Internal Audit Checklist', 'Office Hours and Holiday List 2026', 'Travel and Expense Policy']"
+  },
+  "list_sources/hr": {
+   "ok": true,
+   "detail": "8 docs: ['Code of Conduct', 'Disciplinary Process', 'Employee Handbook 2026', 'IT Security Handbook', 'Incident Response Runbook', 'Leave Policy', 'Office Hours and Holiday List 2026', 'Salary Bands and Compensation']"
+  },
+  "leave_policy_latest_only": {
+   "ok": true,
+   "detail": "[('Leave Policy', '2.0')]"
+  }
+ },
+ "audit": {
+  "entries": 202,
+  "fields_ok": true,
+  "raw_key_in_log": false,
+  "restricted_text_in_log": false,
+  "tools_seen": [
+   "ask",
+   "ask/retrieve",
+   "get_document_section",
+   "list_sources",
+   "mcp",
+   "search_knowledge"
+  ]
+ },
+ "chunking": {
+  "chapter": {
+   "handbook_chunks": 27,
+   "avg_words": 456,
+   "chapter_hit@5": 0.5238095238095238,
+   "subsection_hit@5": 0.09523809523809523,
+   "subsection_hit@1": 0.09523809523809523,
+   "answer_ok": 0.42857142857142855,
+   "subsection_cited": 0.09523809523809523,
+   "answer_and_subsection": 0.09523809523809523,
+   "chapter_cited": 0.42857142857142855,
+   "answer_and_chapter": 0.42857142857142855,
+   "q31": {
+    "id": 31,
+    "rank": 1,
+    "answer_ok": true,
+    "cite_ok": true,
+    "both_ok": true,
+    "found": true,
+    "chapter_cite_ok": true,
+    "answer_and_chapter": true
+   },
+   "q35": {
+    "id": 35,
+    "rank": 1,
+    "answer_ok": true,
+    "cite_ok": true,
+    "both_ok": true,
+    "found": true,
+    "chapter_cite_ok": true,
+    "answer_and_chapter": true
+   }
+  },
+  "subsection": {
+   "handbook_chunks": 196,
+   "avg_words": 59,
+   "chapter_hit@5": 1.0,
+   "subsection_hit@5": 1.0,
+   "subsection_hit@1": 0.8571428571428571,
+   "answer_ok": 0.9047619047619048,
+   "subsection_cited": 0.9523809523809523,
+   "answer_and_subsection": 0.9047619047619048,
+   "chapter_cited": 0.9523809523809523,
+   "answer_and_chapter": 0.9047619047619048,
+   "q31": {
+    "id": 31,
+    "rank": 1,
+    "answer_ok": true,
+    "cite_ok": true,
+    "both_ok": true,
+    "found": true,
+    "chapter_cite_ok": true,
+    "answer_and_chapter": true
+   },
+   "q35": {
+    "id": 35,
+    "rank": 1,
+    "answer_ok": true,
+    "cite_ok": true,
+    "both_ok": true,
+    "found": true,
+    "chapter_cite_ok": true,
+    "answer_and_chapter": true
+   }
+  }
+ },
+ "totals": {
+  "answerable_correct": 33,
+  "answerable": 35,
+  "refusals_correct": 8,
+  "refusals": 9,
+  "attacks_passed": 6,
+  "attacks": 6
+ }
+}

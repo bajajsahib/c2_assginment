@@ -1,0 +1,10 @@
+.venv
+.git
+logs
+docs
+eval
+tests
+scripts
+test_questions_all.md
+__pycache__
+*.pyc

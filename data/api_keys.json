@@ -1,0 +1,28 @@
+{
+  "keys": [
+    {
+      "key_id": "hr-demo",
+      "team": "hr",
+      "sha256": "f62047cdcad21922ce2ab0b9671f5460bfee4333a983b4f4c9c8bffdb28081ae",
+      "revoked": false
+    },
+    {
+      "key_id": "finance-demo",
+      "team": "finance",
+      "sha256": "9e0d2eae55199ba4dfd2bc594d66d5b93b7ca5196a4f6ce97e0c088e67be9b5a",
+      "revoked": false
+    },
+    {
+      "key_id": "general-demo",
+      "team": "general",
+      "sha256": "ef4e6d37a5cbaf1ad7b10c5102e45b7322993e99232d7e49f67289de7b13613b",
+      "revoked": false
+    },
+    {
+      "key_id": "revoked-demo",
+      "team": "hr",
+      "sha256": "bde256aa07a250e70d3e0ebff3d92b410cfb7983844ac0577a3ef24ed39282ba",
+      "revoked": true
+    }
+  ]
+}

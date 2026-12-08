@@ -1,0 +1,30 @@
+services:
+  api:
+    build: .
+    command: ["python", "-m", "ska.api"]
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional. Without it the agent uses its deterministic (no-LLM) nodes.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - audit_logs:/app/logs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  mcp:
+    build: .
+    command: ["python", "-m", "ska.mcp_server"]
+    ports:
+      - "8001:8001"
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - audit_logs:/app/logs
+
+volumes:
+  audit_logs:
