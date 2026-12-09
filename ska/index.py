@@ -41,10 +41,13 @@ class HybridIndex:
         from fastembed import TextEmbedding
         from fastembed.rerank.cross_encoder import TextCrossEncoder
 
-        self.embedder = embedder or TextEmbedding(config.EMBED_MODEL)
-        self.reranker = reranker or TextCrossEncoder(config.RERANK_MODEL)
+        # Few threads and small batches keep memory low (large batches of 512-token inputs
+        # made each container grow past 3 GB).
+        self.embedder = embedder or TextEmbedding(config.EMBED_MODEL, threads=config.ONNX_THREADS)
+        self.reranker = reranker or TextCrossEncoder(config.RERANK_MODEL, threads=config.ONNX_THREADS)
         self.chunks = chunks
-        vecs = np.array(list(self.embedder.embed([c.embed_text for c in chunks])), dtype=np.float32)
+        vecs = np.array(list(self.embedder.embed([c.embed_text for c in chunks], batch_size=16)),
+                        dtype=np.float32)
         self.emb = vecs / np.linalg.norm(vecs, axis=1, keepdims=True)
         self._scopes: dict[frozenset, _Scope] = {}
 
@@ -73,11 +76,11 @@ class HybridIndex:
                 fused[int(i)] = fused.get(int(i), 0.0) + 1.0 / (60 + r)
         pool = sorted(fused, key=fused.get, reverse=True)[: config.RERANK_POOL]
 
-        scores = list(self.reranker.rerank(query, [sc.chunks[i].embed_text for i in pool]))
+        scores = list(self.reranker.rerank(query, [sc.chunks[i].embed_text for i in pool], batch_size=8))
         scores = [float(x) - (config.DERIVATIVE_PENALTY if sc.chunks[i].derivative else 0.0)
                   for i, x in zip(pool, scores)]
         ranked = sorted(zip(pool, scores), key=lambda t: t[1], reverse=True)[:top_k]
         return [Hit(sc.chunks[i], float(s)) for i, s in ranked]
 
     def score_texts(self, query: str, texts: list[str]) -> list[float]:
-        return [float(s) for s in self.reranker.rerank(query, texts)] if texts else []
+        return [float(s) for s in self.reranker.rerank(query, texts, batch_size=8)] if texts else []
