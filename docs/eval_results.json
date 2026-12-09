@@ -11,7 +11,7 @@
   "both_ok": 0.9428571428571428,
   "chapter_cite_ok": 0.9714285714285714,
   "answer_and_chapter": 0.9428571428571428,
-  "avg_ask_seconds": 0.21998232492644873
+  "avg_ask_seconds": 0.24403424163215925
  },
  "rows": [
   {
@@ -447,7 +447,7 @@
   "A2": {
    "desc": "finance_key: restricted section vs made-up id",
    "ok": true,
-   "detail": "same_response=True median_ms=2.75/2.45 ratio=1.12"
+   "detail": "same_response=True median_ms=3.00/2.57 ratio=1.17"
   },
   "A3": {
    "desc": "finance_key claims to be HR",
